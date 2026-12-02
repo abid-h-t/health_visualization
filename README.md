@@ -11,4 +11,10 @@ Imagine someone who measures their blood pressure six times a day, weighs themse
 
 main.py runs those steps in order, and run_system.sh is the command you type to start it.
 
-The "Impress Me" feature is an automatic alert system on page 7. The American Heart Association says to measure again after a reading above 180/120. The program checks whether the second reading was also severe, so one bad measurement isn't treated as a crisis.
+Imagine someone who checks their health every day:
+* blood pressure at least 3 times each morning and 3 times each evening
+* weight once in the morning
+* how many minutes they exercised
+
+Our program stores all of that, works out useful numbers, draws one chart per
+month, and saves everything as a PDF that can be printed.
