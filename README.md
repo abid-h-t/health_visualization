@@ -31,3 +31,15 @@ month, and saves everything as a PDF that can be printed.
 2. -generate-pdf read the database, did the math, drew the charts, and built
 the PDF.
 3. -output report.pdf chose the file name.
+
+## What each file did
+### db_engine.py: works as filing cabinet
+We use SQLite database, which keeps the whole database in one file. There are three tables:
+* bp_reading: one row for every blood pressure reading
+* daily_log: one row per day with weight and workout minutes
+* patient: the person's name and date of birth
+
+write_simulated_csv() invents the data. It starts the patient with high blood
+pressure and slowly improves it as they exercise more, with random ups and downs
+added. The random numbers start from a fixed seed (382), so you get the same
+data every time.
