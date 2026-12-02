@@ -43,3 +43,33 @@ write_simulated_csv() invents the data. It starts the patient with high blood
 pressure and slowly improves it as they exercise more, with random ups and downs
 added. The random numbers start from a fixed seed (382), so you get the same
 data every time.
+
+### analytics.py: the calculator
+* daily_stats() finds each day's highest, lowest, and median reading.
+* linear_trend() finds the trend line.
+* find_alerts() is the "Impress Me" feature.
+
+### visualizer.py: the artist
+It draws the monthly chart. There are two scales, called dual axes:
+left side: blood pressure and weight
+right side: workout minutes
+twinx() is the matplotlib command that adds the second scale.
+
+### pdf_exporter.py: the printer
+It makes pages that are exactly 11 x 8.5 inches, which is normal US paper turned
+sideways (landscape). Everything has a fixed place on the page, so nothing
+overlaps.
+
+### main.py: the manager
+It reads the options you typed (--seed-data and so on) and calls the other
+files in order. If something goes wrong, it prints a short message and returns
+an error code instead of crashing.
+
+## The "Impress Me" Features
+The program looks for trouble by itself and prints alerts on page 7
+### Why it matters
+The American Heart Association says to wait a minute and measure
+again after a severe reading. Your program checks whether the second reading
+agreed, so one bad measurement is not treated like a real crisis.
+Standard deviation, used by Personal Spike, measures how much numbers usually
+bounce around. Three standard deviations above normal is very unusual.
