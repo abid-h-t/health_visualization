@@ -18,3 +18,16 @@ Imagine someone who checks their health every day:
 
 Our program stores all of that, works out useful numbers, draws one chart per
 month, and saves everything as a PDF that can be printed.
+
+## How to run it
+-> Open terminal and go to project folder: cd ~/Desktop/health_visualization/CSC464-664-BloodPressureProject-TALUKDER_ABID
+
+-> Run the program: ./run_system.sh --seed-data --generate-pdf --output report.pdf
+
+-> Open the result: open report.pdf
+
+## What happened, in order
+1. -seed-data created 1,098 made-up readings in data/simulated_health_data.csv, then copied them into the database file data/health.db
+2. -generate-pdf read the database, did the math, drew the charts, and built
+the PDF.
+3. -output report.pdf chose the file name.
