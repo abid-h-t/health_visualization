@@ -22,9 +22,13 @@ month, and saves everything as a PDF that can be printed.
 ## How to run it
 -> Open terminal and go to project folder: cd ~/Desktop/health_visualization/CSC464-664-BloodPressureProject-TALUKDER_ABID
 
+-> Delete the old report: rm -f report.pdf
+
 -> Run the program: ./run_system.sh --seed-data --generate-pdf --output report.pdf
 
 -> Open the result: open report.pdf
+
+---> If something goes wrong open the saved copy: open output/HealthReport_Generated.pdf
 
 ## What happened, in order
 1. -seed-data created 1,098 made-up readings in data/simulated_health_data.csv, then copied them into the database file data/health.db
